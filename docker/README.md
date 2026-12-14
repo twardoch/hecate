@@ -1,16 +1,17 @@
 # HECATE - DOCKER INSTALLATION
 
-
 ## Installation
 
 First you need to install docker on your local computer, see following [tutorial](https://docs.docker.com/install/linux/docker-ce/ubuntu/#set-up-the-repository). Note, for running the docker properly you have be logged as superuser otherwise you will face many partial issues which sometimes does not make much sense.
 
 Check your installation using
+
 ```
 docker -v
 ```
 
 Once you install the docker correctly, follow the instruction below:
+
 ```
 $ git clone https://github.com/yahoo/hecate.git
 $ cd hecate/docker
@@ -18,11 +19,13 @@ $ ./build.sh
 ```
 
 Now the hecate CLI should open up for you or else you may need to:
+
 ```
 docker exec -it hecate bash
 ```
 
 Once you've successfully compiled hecate, it will generate a binary executable under `distribute/bin/`. Run the following command to check if everything works properly:
+
 ```
 $ cd hecate
 $ ./distribute/bin/hecate
@@ -54,7 +57,6 @@ USAGE: hecate -i infile [options]
 ```
 
 Congratulations! You have successfully installed hecate!
-
 
 ## Docker Developer
 
